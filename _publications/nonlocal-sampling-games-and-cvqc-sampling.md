@@ -1,7 +1,7 @@
 ---
 title: "Nonlocal Sampling Games and Classical Verification of Quantum Sampling"
 collection: publications
-category: conference
+category: conferences
 permalink: /publication/compiled-nonlocal-games-from-any-tcf
 excerpt: ''
 date: 2026-10-05
